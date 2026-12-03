@@ -9,11 +9,11 @@ Better Lights adds extra dynamic lighting to weapons, NPCs, items, projectiles, 
 <!-- steam-workshop-stats:start -->
 [Steam Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3597784225)
 
-- Subscribers: **157,639**
-- Lifetime subscribers: **303,185**
-- Favorites: **14,116**
-- Views: **142,920**
-- Last updated: **2026-12-02**
+- Subscribers: **157,765**
+- Lifetime subscribers: **303,595**
+- Favorites: **14,127**
+- Views: **143,034**
+- Last updated: **2026-12-03**
 <!-- steam-workshop-stats:end -->
 
 > [!IMPORTANT]
